@@ -2,7 +2,7 @@
 title: "# Bug Report on KI Chat Prompts"
 date: 2026-10-24
 categories:
-  - "allgemein"
+  - "tech"
 heroImage: "./images/ltjoekampradgt-6adc859061c00.png"
 ---
 
