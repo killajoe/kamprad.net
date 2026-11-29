@@ -2,6 +2,7 @@
 import { getCollection, render } from 'astro:content';
 import '../../styles/global.css';
 import { Image } from 'astro:assets';
+import { slugify } from '../../utils/categories';
 
 const posts = (await getCollection('blog')).sort(
 	(a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()
@@ -9,6 +10,16 @@ const posts = (await getCollection('blog')).sort(
 
 const [latest, ...older] = posts;
 const Content = latest ? (await render(latest)).Content : null;
+
+// category slug -> { name, count }
+const counts = new Map<string, { name: string; count: number }>();
+for (const post of posts) {
+	for (const c of post.data.categories) {
+		const slug = slugify(c);
+		counts.set(slug, { name: c, count: (counts.get(slug)?.count ?? 0) + 1 });
+	}
+}
+const categories = [...counts].sort((a, b) => a[1].name.localeCompare(b[1].name));
 ---
 
 <!DOCTYPE html>
@@ -57,13 +68,30 @@ const Content = latest ? (await render(latest)).Content : null;
 								{post.data.pubDate.toISOString().slice(0, 10)}
 							</time>
 							<a href={`/blog/${post.id}/`}>{post.data.title}</a>
+							{post.data.categories.length > 0 && (
+								<span class="cats">
+									{post.data.categories.map((c, i) => (
+										<>{i > 0 && ', '}<a href={`/categories/${slugify(c)}/`}>{c}</a></>
+									))}
+								</span>
+							)}
 						</li>
 					))}
 				</ul>
 			</>
 		)}
 
-		<footer>// {posts.length} entries found.</footer>
+		<footer>
+			<div>// {posts.length} entries found.</div>
+			{categories.length > 0 && (
+				<div class="footer-cats">
+					<a href="/categories/">categories</a>:
+					{categories.map(([slug, { name, count }], i) => (
+						<>{i > 0 && ', '}<a href={`/categories/${slug}/`}>{name}</a> <span class="dim">({count})</span></>
+					))}
+				</div>
+			)}
+		</footer>
 	</main>
 
 	<style>
@@ -105,7 +133,8 @@ const Content = latest ? (await render(latest)).Content : null;
 		}
 		.post-list li {
 			display: flex;
-			gap: 1.5ch;
+			flex-wrap: wrap;
+			gap: 0.25rem 1.5ch;
 			padding: 0.45rem 0;
 			border-bottom: 1px dashed var(--border);
 			align-items: baseline;
@@ -115,17 +144,32 @@ const Content = latest ? (await render(latest)).Content : null;
 			font-size: 0.9rem;
 			flex-shrink: 0;
 		}
+		.cats {
+			margin-left: auto;
+			color: var(--dim);
+			font-size: 0.8rem;
+			text-align: right;
+		}
+		.cats a {
+			color: var(--dim);
+		}
 		footer {
 			margin-top: 2.5rem;
 			color: var(--dim);
 			font-size: 0.85rem;
 		}
-        .hero {
-		width: 100%;
-		height: auto;
-		margin: 1.25rem 0 0 0;
-		border: 1px solid var(--border);
-		border-radius: 4px;
+		.footer-cats {
+			margin-top: 0.5rem;
+		}
+		.dim {
+			color: var(--dim);
+		}
+		.hero {
+			width: 100%;
+			height: auto;
+			margin: 1.25rem 0 0 0;
+			border: 1px solid var(--border);
+			border-radius: 4px;
 		}
 	</style>
 </body>
