@@ -1,6 +1,8 @@
 ---
 title: "#joekamprad's EndeavourOS BLOG:"
 date: 2019-09-27
+categories: 
+  - "endeavouros"
 coverImage: "eos-generating-community-culture.png"
 ---
 
