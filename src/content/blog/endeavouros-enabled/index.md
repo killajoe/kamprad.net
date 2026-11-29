@@ -2,7 +2,7 @@
 title: "#EndeavourOS enabled"
 date: 2026-05-03
 categories: 
-  - "allgemein"
+  - "endeavouros"
 heroImage: "./images/ltjoekampradgt-69f7b3a3cbbf7.png"
 ---
 
