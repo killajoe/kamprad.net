@@ -1,6 +1,8 @@
 ---
 title: "#cooking_it"
 date: 2025-05-08
+categories: 
+  - "food"
 ---
 
 ![](images/2025-05-08_21-06.png)
