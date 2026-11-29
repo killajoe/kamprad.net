@@ -2,7 +2,7 @@
 title: "AUR issue is a prime example of these scaling and trust dilemmas."
 date: 2026-06-25
 categories: 
-  - "allgemein"
+  - "linux"
 heroImage: "./images/trust-the-aur.png"
 ---
 
