@@ -2,7 +2,7 @@
 title: "#age-verification"
 date: 2026-03-06
 categories:
-  - "allgemein"
+  - "society"
 heroImage: "./images/verifikation.png"
 ---
 
