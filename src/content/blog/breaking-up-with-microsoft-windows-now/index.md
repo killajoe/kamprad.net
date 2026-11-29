@@ -2,7 +2,7 @@
 title: "#Breaking up with microsoft windows now!"
 date: 2025-10-12
 categories: 
-  - "allgemein"
+  - "linux"
 ---
 
 https://youtu.be/4PyxWPuIUyk?si=Qns4G64VjoTng6-v
