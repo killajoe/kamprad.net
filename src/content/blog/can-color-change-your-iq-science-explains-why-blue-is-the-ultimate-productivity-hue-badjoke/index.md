@@ -2,7 +2,7 @@
 title: "# Can Color Change Your IQ? Science Explains Why Blue is the Ultimate Productivity Hue {bad}]joke["
 date: 2026-04-19
 categories: 
-  - "allgemein"
+  - "nonsense"
 ---
 
 Humanity’s relationship with the electromagnetic spectrum is far from impartial. While we might claim to be rational beings, our wardrobes and living rooms suggest we are essentially sophisticated primates with very specific pigment fixations. Whether you curate a sanctuary of muted "greige" or prefer a home that looks like a high-speed collision in a crayon factory, your brain is constantly reacting to these wavelengths.
