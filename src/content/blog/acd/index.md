@@ -26,6 +26,8 @@ https://youtu.be/oCe6dCaEWCo
 
 https://youtu.be/mfqcgALDLLE
 
-https://youtube.com/playlist?list=PLcM4ZwI542Co146AHagFZuYMnw437loMq
+https://youtube.com/playlist
 
 https://youtu.be/vQANrgpnztw
+
+https://youtu.be/y4A6G6wPmhg <--rocks!
