@@ -2,7 +2,7 @@
 title: "#covid19"
 date: 2020-03-28
 categories: 
-  - "allgemein"
+  - "society"
 heroImage: "./images/covid19.jpg"
 ---
 
