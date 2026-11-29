@@ -2,7 +2,7 @@
 title: "# display calibration on Linux?"
 date: 2025-05-15
 categories:
-  - "allgemein"
+  - "linux"
 heroImage: "./images/2025-05-15_13-43.png"
 ---
 
