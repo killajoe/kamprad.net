@@ -2,7 +2,7 @@
 title: "AC!D"
 date: 2022-01-24
 categories: 
-  - "allgemein"
+  - "music"
 heroImage: "./images/number-23-night.png"
 ---
 
