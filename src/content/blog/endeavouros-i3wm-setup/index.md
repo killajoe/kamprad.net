@@ -1,6 +1,8 @@
 ---
 title: "#EndeavourOS-i3wm-setup"
 date: 2024-05-12
+categories: 
+  - "endeavouros"
 ---
 
 [https://github.com/endeavouros-team/endeavouros-i3wm-setup](https://github.com/endeavouros-team/endeavouros-i3wm-setup)
