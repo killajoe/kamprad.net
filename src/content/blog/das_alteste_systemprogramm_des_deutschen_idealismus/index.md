@@ -2,7 +2,7 @@
 title: "#Das_älteste_Systemprogramm_des_deutschen_Idealismus"
 date: 2023-06-27
 categories: 
-  - "allgemein"
+  - "society"
 heroImage: "./images/2023-06-27_14-54.png"
 ---
 
