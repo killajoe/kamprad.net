@@ -1,0 +1,38 @@
+---
+import { getCollection } from 'astro:content';
+import '../../styles/global.css';
+import { slugify } from '../../utils/categories';
+
+const posts = await getCollection('blog');
+const counts = new Map<string, { name: string; count: number }>();
+for (const post of posts) {
+	for (const c of post.data.categories) {
+		const slug = slugify(c);
+		counts.set(slug, { name: c, count: (counts.get(slug)?.count ?? 0) + 1 });
+	}
+}
+const categories = [...counts].sort((a, b) => a[1].name.localeCompare(b[1].name));
+---
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>Categories &ndash; joekamprad</title>
+	<link rel="icon" href="/favicon.ico" sizes="any" />
+</head>
+<body>
+	<main>
+		<nav style="margin-bottom: 2rem; font-size: 0.9rem;">
+			<a href="/">cd ~</a>
+		</nav>
+		<h1>categories</h1>
+		<ul>
+			{categories.map(([slug, { name, count }]) => (
+				<li><a href={`/categories/${slug}/`}>{name}</a> ({count})</li>
+			))}
+		</ul>
+	</main>
+</body>
+</html>

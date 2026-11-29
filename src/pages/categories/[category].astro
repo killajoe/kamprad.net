@@ -1,0 +1,83 @@
+---
+import { getCollection } from 'astro:content';
+import '../../styles/global.css';
+import { slugify } from '../../utils/categories';
+
+export async function getStaticPaths() {
+	const posts = (await getCollection('blog')).sort(
+		(a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf(),
+	);
+
+	// slug -> display name
+	const names = new Map<string, string>();
+	for (const post of posts) {
+		for (const c of post.data.categories) names.set(slugify(c), c);
+	}
+
+	return [...names].map(([slug, name]) => ({
+		params: { category: slug },
+		props: {
+			name,
+			posts: posts.filter((p) => p.data.categories.some((c) => slugify(c) === slug)),
+		},
+	}));
+}
+
+const { name, posts } = Astro.props;
+---
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>{name} &ndash; joekamprad</title>
+	<link rel="icon" href="/favicon.ico" sizes="any" />
+</head>
+<body>
+	<main>
+		<nav class="top-nav" aria-label="Navigation">
+			<a href="/">cd ~</a>
+			<a href="/blog/">&larr; back to #blog</a>
+		</nav>
+
+		<h1>category: {name}</h1>
+		<ul>
+			{posts.map((post) => (
+				<li>
+					<time datetime={post.data.pubDate.toISOString()}>
+						{post.data.pubDate.toISOString().slice(0, 10)}
+					</time>
+					<a href={`/blog/${post.id}/`}>{post.data.title}</a>
+				</li>
+			))}
+		</ul>
+	</main>
+
+	<style>
+		.top-nav {
+			display: flex;
+			justify-content: space-between;
+			gap: 1rem;
+			margin-bottom: 2rem;
+			font-size: 0.9rem;
+		}
+		h1 {
+			color: var(--accent);
+			font-size: clamp(1.4rem, 4vw, 2.1rem);
+		}
+		ul {
+			list-style: none;
+			padding: 0;
+		}
+		li {
+			display: flex;
+			gap: 1.5ch;
+			margin-bottom: 0.5rem;
+		}
+		time {
+			color: var(--dim);
+		}
+	</style>
+</body>
+</html>
