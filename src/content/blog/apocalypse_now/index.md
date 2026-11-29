@@ -2,7 +2,7 @@
 title: "#Apocalypse_NOW"
 date: 2023-06-24
 categories: 
-  - "allgemein"
+  - "society"
 heroImage: "./images/2023-06-24_23-53.png"
 ---
 
