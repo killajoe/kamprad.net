@@ -2,7 +2,7 @@
 title: "#FAQ _Why you should NOT use grub-customizer?"
 date: 2023-02-28
 categories: 
-  - "allgemein"
+  - "linux"
 ---
 
 ![](images/64x64.png)
