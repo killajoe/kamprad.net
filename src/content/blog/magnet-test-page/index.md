@@ -1,6 +1,8 @@
 ---
 title: "#EndeavourOS Magnet"
 date: 2023-10-16
+categories: 
+  - "endeavouros"
 ---
 
 ### EndeavourOS BitTorrent Download (recommended)
