@@ -2,7 +2,7 @@
 title: "#What is EndeavourOS ?"
 date: 2022-02-16
 categories: 
-  - "allgemein"
+  - "endeavouros"
 ---
 
 ![](images/ungeheuer-login-1024x576.png)
