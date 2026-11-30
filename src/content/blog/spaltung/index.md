@@ -2,7 +2,7 @@
 title: "#SPALTUNG"
 date: 2023-01-06
 categories: 
-  - "allgemein"
+  - "society"
 ---
 
 Welcome to 2023 the year of Cleavage.
