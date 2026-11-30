@@ -1,6 +1,8 @@
 ---
 title: "#Abo-Fallen vs. kostenlose Open Source Alternativen"
 date: 2026-02-15
+categories: 
+  - "tech"
 ---
 
 In einer Zeit, in der immer mehr Software nur noch als Abonnement angeboten wird und klassische Kaufversionen seltener werden, kann es sich lohnen, einen Blick auf freie Alternativen zu werfen. Das gilt sowohl für Menschen, die Kosten sparen möchten, als auch für diejenigen, die langfristig unabhängiger von Lizenzmodellen bleiben wollen.
