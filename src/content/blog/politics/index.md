@@ -2,7 +2,7 @@
 title: "#Politics"
 date: 2026-03-01
 categories: 
-  - "allgemein"
+  - "society"
 heroImage: "./images/consume-people.png"
 ---
 
