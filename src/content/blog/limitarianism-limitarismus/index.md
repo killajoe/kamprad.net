@@ -2,7 +2,7 @@
 title: "#Limitarianism/Limitarismus"
 date: 2025-05-31
 categories: 
-  - "allgemein"
+  - "society"
 ---
 
 **Why wealth needs limits? / Warum Reichtum Grenzen braucht?**
