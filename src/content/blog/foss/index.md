@@ -2,7 +2,7 @@
 title: "#FOSS"
 date: 2026-03-06
 categories: 
-  - "allgemein"
+  - "linux"
 heroImage: "./images/safeopensource.jpg"
 ---
 
