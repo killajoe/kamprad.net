@@ -2,7 +2,7 @@
 title: "happy birthday joe!"
 date: 2020-05-17
 categories: 
-  - "allgemein"
+  - "personal"
 ---
 
 Es ist Sonntag der 17. Mai 2020, eigentlich haben alle frei und ich hätte Familie und 1.. 2 Freunde zum Grillen auf der Terrasse eingeladen.
