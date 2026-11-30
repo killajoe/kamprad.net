@@ -2,7 +2,7 @@
 title: "#the future of linux [AI wars]"
 date: 2025-03-25
 categories: 
-  - "allgemein"
+  - "linux"
 ---
 
 ![](images/012e501b-adc5-4d77-a00a-6bf7dba05cbf-1024x585.webp)
