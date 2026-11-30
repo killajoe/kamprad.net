@@ -2,7 +2,7 @@
 title: "#Technologische-Singularität"
 date: 2023-12-15
 categories: 
-  - "allgemein"
+  - "tech"
 ---
 
 ![](images/singularity-1024x281.png)
