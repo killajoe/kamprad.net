@@ -1,6 +1,8 @@
 ---
 title: "#works"
 date: 2019-09-05
+categories: 
+  - "art"
 ---
 
 ## #art#work#typographics
