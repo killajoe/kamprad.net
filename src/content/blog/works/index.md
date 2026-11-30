@@ -43,6 +43,10 @@ categories:
 
 [https://github.com/endeavouros-team/EndeavourOS-calamares](https://github.com/endeavouros-team/EndeavourOS-calamares)
 
+![](images/eos-sway.png)
+
+[https://github.com/endeavouros-team/endeavouros-sway-setup](https://github.com/endeavouros-team/endeavouros-sway-setup)
+
 ![](images/app_menu.avif)
 
 [https://github.com/killajoe/sway_tools](https://github.com/killajoe/sway_tools)
