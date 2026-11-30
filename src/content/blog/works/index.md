@@ -14,7 +14,7 @@ categories:
 
 
 
-![](images/ucb-743x1024.png
+![](images/ucb-743x1024.png)
 
 
 ![](images/kulturrevolution-731x1024.png)
