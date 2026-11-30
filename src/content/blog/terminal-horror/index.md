@@ -2,7 +2,7 @@
 title: "#terminal horror?"
 date: 2025-03-08
 categories: 
-  - "allgemein"
+  - "linux"
 ---
 
 Is it really such a high burden to be in the need to use the terminal?
