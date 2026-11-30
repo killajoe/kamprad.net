@@ -1,6 +1,8 @@
 ---
 title: "#Framework 13 running EndeavourOS"
 date: 2025-04-26
+categories: 
+  - "endeavouros"
 ---
 
 ## [**Framework 13 AMD DYI AMD Ryzen™ 7 7840U**](https://frame.work/laptop13?tab=specs&slug=laptop-diy-13-gen-amd)
