@@ -2,7 +2,7 @@
 title: "#web"
 date: 2019-06-04
 categories: 
-  - "allgemein"
+  - "society"
 ---
 
 The neutrality of the Internet is not negotiable! It is not a question of preventing illegal activities, but of restricting freedom of speech.
