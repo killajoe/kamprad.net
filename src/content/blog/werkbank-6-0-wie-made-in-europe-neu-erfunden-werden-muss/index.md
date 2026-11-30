@@ -2,7 +2,7 @@
 title: "Werkbank 6.0: Wie „Made in Europe“ neu erfunden werden muss"
 date: 2026-07-31
 categories: 
-  - "allgemein"
+  - "society"
 heroImage: "./images/transforming-industry.png"
 ---
 
