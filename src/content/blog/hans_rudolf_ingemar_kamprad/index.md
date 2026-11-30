@@ -2,7 +2,7 @@
 title: "#Hans_Rudolf_Ingemar_Kamprad"
 date: 2025-02-04
 categories:
-  - "allgemein"
+  - "personal"
 ---
 
 ![](images/hans_rudolf_ingemar_kamprad-1024x724.png)
