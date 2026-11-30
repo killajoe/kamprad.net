@@ -2,7 +2,7 @@
 title: "#Kurzfristenergieversorgungssicherungsmaßnahmenverordnung"
 date: 2022-12-08
 categories: 
-  - "allgemein"
+  - "society"
 ---
 
 Die Bundesregierung hat die Kurzfristenergieversorgungssicherungsmaßnahmenverordnung, kurz EnSikuMaV, zum 1. September 2022 verabschiedet.
