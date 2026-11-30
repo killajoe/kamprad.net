@@ -2,7 +2,7 @@
 title: "#Mut"
 date: 2023-06-16
 categories: 
-  - "allgemein"
+  - "society"
 ---
 
 # **Seid mutig.**  
