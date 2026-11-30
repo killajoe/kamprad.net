@@ -1,6 +1,8 @@
 ---
 title: "#MikroTik hAP ax³ the must have for the nerd in you [Network Nerds?]"
 date: 2026-04-19
+categories: 
+  - "tech"
 coverImage: "buhu_uhu.png"
 ---
 
