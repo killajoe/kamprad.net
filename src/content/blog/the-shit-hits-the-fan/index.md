@@ -1,6 +1,8 @@
 ---
 title: "#the shit hits the fan"
 date: 2025-05-15
+categories: 
+  - "society"
 coverImage: "error-success.jpg"
 ---
 
