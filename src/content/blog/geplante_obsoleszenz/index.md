@@ -1,6 +1,8 @@
 ---
 title: "#Geplante_Obsoleszenz"
 date: 2023-05-29
+categories: 
+  - "tech"
 heroImage: "./images/geplante_obsoleszenz.jpg"
 ---
 
