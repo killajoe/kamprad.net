@@ -2,7 +2,7 @@
 title: "#killajoe_2004"
 date: 2025-02-01
 categories: 
-  - "allgemein"
+  - "art"
 heroImage: "./images/killajoe_2004-pdf.jpg"
 ---
 
