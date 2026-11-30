@@ -2,7 +2,7 @@
 title: "Why do we keep falling for the lie that Bluetooth works?"
 date: 2023-05-01
 categories: 
-  - "allgemein"
+  - "tech"
 heroImage: "./images/bluetooth.jpeg"
 ---
 
