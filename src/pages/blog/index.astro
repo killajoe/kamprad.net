@@ -40,6 +40,9 @@ const categories = [...counts].sort((a, b) => a[1].name.localeCompare(b[1].name)
 		<div class="prompt"><span>joe@kamprad.net</span>:~/blog$ ls -lt ./posts/</div>
 		<h1><em>#blog</em></h1>
 
+		<div class="prompt"><span>joe@kamprad.net</span>:~/blog$ grep -ri ./posts/</div>
+		<div id="search"></div>
+
 {latest && Content && (
 	<article class="latest">
 		<div class="prompt"><span>joe@kamprad.net</span>:~/blog$ cat ./posts/latest</div>
@@ -81,6 +84,17 @@ const categories = [...counts].sort((a, b) => a[1].name.localeCompare(b[1].name)
 			</>
 		)}
 
+<link href="/pagefind/pagefind-ui.css" rel="stylesheet" />
+<script is:inline src="/pagefind/pagefind-ui.js"></script>
+<script is:inline>
+	// Pagefind only exists after a production build, so guard against dev mode
+	window.addEventListener('DOMContentLoaded', () => {
+		if (window.PagefindUI) {
+			new PagefindUI({ element: '#search', showImages: false });
+		}
+	});
+</script>
+
 		<footer>
 			<div>// {posts.length} entries found.</div>
 			{categories.length > 0 && (
@@ -109,6 +123,23 @@ const categories = [...counts].sort((a, b) => a[1].name.localeCompare(b[1].name)
 			color: var(--accent);
 			font-style: normal;
 		}
+#search {
+	margin-bottom: 2.5rem;
+	/* Map Pagefind UI colors to the site theme (variables come from global.css) */
+	--pagefind-ui-primary: var(--accent);
+	--pagefind-ui-text: var(--fg);
+	--pagefind-ui-background: var(--bg-elevated);
+	--pagefind-ui-border: var(--border);
+	--pagefind-ui-tag: var(--bg-elevated);
+	--pagefind-ui-border-width: 1px;
+	--pagefind-ui-border-radius: 4px;
+	--pagefind-ui-font: inherit;
+}
+#search :global(mark) {
+	background: rgba(127, 127, 255, 0.3);
+	color: inherit;
+	border-radius: 2px;
+}
 		.latest {
 			margin-bottom: 3rem;
 			padding-bottom: 2rem;

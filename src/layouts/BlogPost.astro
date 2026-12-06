@@ -29,11 +29,11 @@ const { title, description, pubDate, updatedDate, heroImage, categories, tags, n
 			<a href="/blog/">&larr; back to #blog</a>
 		</nav>
 
-		<article>
+		<article data-pagefind-body>
 			<header class="post-header">
-				<div class="prompt"><span>joe@kamprad.net</span>:~/blog$ cat post.md</div>
-				<h1>{title}</h1>
-				<div class="meta">
+				<div class="prompt" data-pagefind-ignore><span>joe@kamprad.net</span>:~/blog$ cat post.md</div>>
+				<h1 data-pagefind-meta="title">{title}</h1>
+				<div class="meta" data-pagefind-ignore>
 					<span>date: <time datetime={pubDate.toISOString()}>{pubDate.toISOString().slice(0, 10)}</time></span>
 					{updatedDate && (
 						<span>updated: <time datetime={updatedDate.toISOString()}>{updatedDate.toISOString().slice(0, 10)}</time></span>
