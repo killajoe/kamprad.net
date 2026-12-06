@@ -40,9 +40,6 @@ const categories = [...counts].sort((a, b) => a[1].name.localeCompare(b[1].name)
 		<div class="prompt"><span>joe@kamprad.net</span>:~/blog$ ls -lt ./posts/</div>
 		<h1><em>#blog</em></h1>
 
-		<div class="prompt"><span>joe@kamprad.net</span>:~/blog$ grep -ri ./posts/</div>
-		<div id="search"></div>
-
 {latest && Content && (
 	<article class="latest">
 		<div class="prompt"><span>joe@kamprad.net</span>:~/blog$ cat ./posts/latest</div>
@@ -60,7 +57,8 @@ const categories = [...counts].sort((a, b) => a[1].name.localeCompare(b[1].name)
 		</div>
 	</article>
 )}
-
+		<div class="prompt"><span>joe@kamprad.net</span>:~/blog$ grep -ri ./posts/</div>
+		<div id="search"></div>
 		{older.length > 0 && (
 			<>
 				<div class="prompt"><span>joe@kamprad.net</span>:~/blog$ ls ./posts/older/</div>
@@ -83,7 +81,6 @@ const categories = [...counts].sort((a, b) => a[1].name.localeCompare(b[1].name)
 				</ul>
 			</>
 		)}
-
 <link href="/pagefind/pagefind-ui.css" rel="stylesheet" />
 <script is:inline src="/pagefind/pagefind-ui.js"></script>
 <script is:inline>
