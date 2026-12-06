@@ -15,3 +15,5 @@ but to accept the apocalypse as fact, in the sense that we are lost if we just w
 So we should act.
 
 _[Slavoj Zizek](https://en.wikipedia.org/wiki/Slavoj_%C5%BDi%C5%BEek)_
+
+https://youtu.be/5MVc28voJCA
