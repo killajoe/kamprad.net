@@ -346,7 +346,7 @@ And it was not like two hours before the update i tried it and it was failing th
 
 🥳
 
-## \[June 9th 2026\] - joe in vacation
+## [June 9th 2026\] - joe in vacation
 
 ![](images/bios-JFP30.03.19.jpg)
 ![](images/Screenshot_20260609_152133-1.png)
@@ -354,4 +354,8 @@ And it was not like two hours before the update i tried it and it was failing th
 
 Absolutely loving it still, i can do everything when on the road, only best is to add a second display indeed..
 
-Updated to latest Bios Version JFP30.03.19 no issues also do not see improvement at the moment but not checked the changelog too.. [https://community.frame.work/t/framework-laptop-13-ryzen-7040-bios-3-19-release-beta/82775](https://community.frame.work/t/framework-laptop-13-ryzen-7040-bios-3-19-release-beta/82775)
+Updated to latest Bios Version JFP30.03.19 no issues also do not see improvement at the moment but not checked the changelog too.. [https://community.frame.work/t/framework-laptop-13-ryzen-7040-bios-3-19-release-beta/82775](https://community.frame.work/t/framework-laptop-13-ryzen-7040-bios-3-19-release-beta/82775
+
+## Framework Tool Tui
+![](images/framework-tool-tui.png)
+https://github.com/grouzen/framework-tool-tui
