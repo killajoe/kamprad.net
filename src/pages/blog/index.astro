@@ -167,6 +167,10 @@ const categories = [...counts].sort((a, b) => a[1].name.localeCompare(b[1].name)
 			border-bottom: 1px dashed var(--border);
 			align-items: baseline;
 		}
+		/* Date takes the full row, title wraps to the next line */
+		.post-list time {
+			flex-basis: 100%;
+		}
 		time {
 			color: var(--dim);
 			font-size: 0.9rem;
