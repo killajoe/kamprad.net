@@ -1,5 +1,5 @@
 ---
-title: "# display calibration on Linux?"
+title: "#display calibration on Linux?"
 date: 2025-05-15
 categories:
   - "linux"
