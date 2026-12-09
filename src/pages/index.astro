@@ -52,7 +52,7 @@ const latestPosts = (await getCollection('blog'))
 			</section>
 		)}
 
-        <footer>// server online.  <a href="/about">about.</a> <a href="/privacy">privacy.</a></footer>
+		<footer>// server online.  <a href="/about">about.</a> <a href="/privacy">privacy.</a></footer>
 	</main>
 
 	<style>
@@ -61,6 +61,7 @@ const latestPosts = (await getCollection('blog'))
 			--fg: #d7dae0;
 			--accent: #7f7fff;
 			--dim: #5b6070;
+			--glow: rgba(127, 127, 255, 0.12);
 		}
 		@media (prefers-color-scheme: light) {
 			:root {
@@ -68,25 +69,38 @@ const latestPosts = (await getCollection('blog'))
 				--fg: #1c1e26;
 				--accent: #5a4fcf;
 				--dim: #8a8fa0;
+				--glow: rgba(90, 79, 207, 0.08);
 			}
 		}
 		* {
 			box-sizing: border-box;
 		}
+		/* Solid page color lives on html so it always fills the canvas */
+		html {
+			background: var(--bg);
+		}
 		html,
 		body {
-			min-height: 100%;
 			margin: 0;
 		}
 		body {
-			background: var(--bg);
+			min-height: 100vh;  /* fallback for older browsers */
+			min-height: 100dvh; /* follows mobile browser UI (address bar) */
 			color: var(--fg);
 			font-family: ui-monospace, "JetBrains Mono", "Fira Code", Menlo, Consolas, monospace;
 			display: flex;
 			align-items: center;
 			justify-content: center;
 			padding: 2rem 1.5rem;
-			background-image: radial-gradient(circle at 50% 40%, rgba(127, 127, 255, 0.12), transparent 60%);
+		}
+		/* Glow layer: always covers the viewport, independent of content height */
+		body::before {
+			content: "";
+			position: fixed;
+			inset: 0;
+			z-index: -1;
+			pointer-events: none;
+			background: radial-gradient(circle at 50% 40%, var(--glow), transparent 60%);
 		}
 		main {
 			max-width: 42rem;
