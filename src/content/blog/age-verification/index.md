@@ -38,13 +38,15 @@ we must stop being afraid of having a voice against rules, even when it comes to
 
 And Europe?
 
-Germany?:
+Germany?
 
 > In addition, the parents" right to bring up children, guaranteed in the Basic Law, could "constitute another obstacle to a ban on social media platforms".
 
 [https://www.tagesschau.de/inland/gesellschaft/social-media-verbot-gutachten-100.html](https://www.tagesschau.de/inland/gesellschaft/social-media-verbot-gutachten-100.html)
 
 [https://www.tagesschau.de/ausland/europa/meta-alterskontrolle-eu-100.html](https://www.tagesschau.de/ausland/europa/meta-alterskontrolle-eu-100.html)
+
+Update, Oktober 2026: meine Eingabe zur Konsultation des EU KIDS Act // my submission to the consultation on the EU KIDS Act
 
 ## Feedback to the EU KIDS Act proposal (COM(2026) 681 final, 2026/0286(COD))
 
