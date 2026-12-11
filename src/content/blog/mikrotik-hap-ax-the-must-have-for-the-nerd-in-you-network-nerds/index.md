@@ -12,8 +12,7 @@ After putting it through its paces for a few days .. handling everything from an
 
 [https://mikrotik.com/product/hap\_ax3](https://mikrotik.com/product/hap_ax3)
 
-[![](images/screenshot_2026-04-19_13-14-47-1024x539.png)](https://www.kamprad.net/wp-content/uploads/2026/04/screenshot_2026-04-19_13-14-47.png)
-
+![](images/screenshot_2026-04-19_13-14-47-1024x539.png)
 ### The Hardware: It’s a Powerhouse
 
 The hAP ax³ packs a Quad-Core ARM CPU that barely breaks a sweat during daily tasks. This means you have plenty of extra power for "bonus" services:
@@ -24,7 +23,7 @@ The hAP ax³ packs a Quad-Core ARM CPU that barely breaks a sweat during daily t
 
 ### Tweaking Your Wi-Fi: Success is in the Details
 
-[![](images/screenshot_2026-04-19_13-17-22-1024x303.png)](https://www.kamprad.net/wp-content/uploads/2026/04/screenshot_2026-04-19_13-17-22.png)
+![](images/screenshot_2026-04-19_13-17-22-1024x303.png)
 
 This router uses the new Wi-Fi menu in [RouterOS.](https://mikrotik.com/software) To get the best range and stability, you need to understand how a few settings work together:
 
