@@ -22,7 +22,7 @@ Unwissenheit schützt vor Strafe nicht, hieß es früher. Heute schützt uns nic
 
 ---
 
-## Die bestinformierten Mitläufer aller Zeiten
+# Die am besten informierten Mitläufer aller Zeiten...
 
 Noch nie wusste eine Generation so viel. Für jede Frage gibt es eine Antwort, für jede Antwort eine Quelle und für jede Quelle einen Kommentarbereich, in dem jemand das Gegenteil behauptet. Wir messen Puls, Schlaf, Schritte und Bildschirmzeit, und diese Zahlen sind ehrlich zu uns. **Wir sind es nicht.**
 
