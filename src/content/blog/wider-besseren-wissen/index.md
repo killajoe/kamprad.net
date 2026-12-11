@@ -12,7 +12,6 @@ categories:
 
 > *Das ist die Jetztzeit.*
 
----
 
 Wir wissen es. Das ist das Absurde daran. **Wir wissen es.**
 
@@ -20,7 +19,6 @@ Wir wissen, dass das kack Handy um zwei Uhr nachts nichts mehr zu sagen hat, und
 
 Unwissenheit schützt vor Strafe nicht, hieß es früher. Heute schützt uns nicht einmal mehr das Wissen. Wir haben den Beipackzettel gelesen, verstanden und ordentlich gefaltet, und dann schlucken wir die ganze Packung trotzdem.
 
----
 
 # Die am besten informierten Mitläufer aller Zeiten...
 
@@ -30,7 +28,6 @@ Wir nennen das Pragmatismus, manchmal auch „keine Zeit“ oder „bringt doch 
 
 Diese Modelle rechnen fest damit, dass wir nicht widersprechen. Meistens behalten sie recht.
 
----
 
 ## Ich habe aufgehört, zuzustimmen
 
@@ -46,9 +43,7 @@ Das passiert jeden Tag, immer wieder, und manches zieht sich **über Monate**. E
 Darauf ist das ganze System ausgelegt: Es baut auf Ermüdung. Jede verschleppte Antwort, jedes „Wir prüfen Ihr Anliegen“ und jedes Formular, das man ein drittes Mal ausfüllen muss, ist eine Wette darauf, dass du aufgibst. Die meisten geben irgendwann auf, und das ist einkalkuliert. Es steht als Posten in irgendeiner Tabelle, sauber verbucht unter *Kulanzvermeidung*. 
 In wirklichleit ist es eine von SAP (oder sonstwen) entwickelte Service Vermeidungs Strategie.
 
-## **Ich gebe nicht auf.** Ich halte das nicht für Heldentum, sondern für Haltung.
-
----
+**Ich gebe nicht auf.** Ich halte das nicht für Heldentum, sondern für Haltung.
 
 Widersprechen ist zermürbend, unbequem und selten befriedigend. Manchmal gewinnt man, oft bekommt man nur ein halbes Zugeständnis, und gelegentlich bleibt garnichts ausser ein Stück Gewissheit, nicht still gewesen zu sein.
 
