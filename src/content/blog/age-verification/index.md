@@ -20,7 +20,7 @@ That idea is fundamentally misguided, and no one will convince me that it is rea
 
 We can say we support the protection of children. Even if we do not agree with how it is implemented.
 
-Real protection would need several key elements. These include \[insert points\]. We need an open discussion about how to implement this effectively. It's important to do this without compromising integrity and data protection.
+Real protection would need several key elements. These include [insert many points]. We need an open discussion about how to implement this effectively. It's important to do this without compromising integrity and data protection.
 
 [https://www.eff.org/deeplinks/2026/03/rep-finke-was-right-age-gating-isnt-about-kids-its-about-control](https://www.eff.org/deeplinks/2026/03/rep-finke-was-right-age-gating-isnt-about-kids-its-about-control)
 
