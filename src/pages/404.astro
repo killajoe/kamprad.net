@@ -1,8 +1,40 @@
 ---
 // src/pages/404.astro
-import Layout from '../layouts/Layout.astro';
+import "../styles/global.css";
+
+const title = "404 – Not Found – joekamprad";
 ---
-<Layout title="404 – Not Found">
-  <h1>Page not found</h1>
-  <p><a href="/">Back to start</a></p>
-</Layout>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>{title}</title>
+	<meta name="robots" content="noindex" />
+	<link rel="icon" href="/favicon.ico" sizes="any" />
+</head>
+<body>
+	<main class="notfound">
+		<p class="prompt"><span>joe@kamprad</span>:~$ cd <span class="path">somewhere</span></p>
+		<pre><code>bash: cd: <span class="path">somewhere</span>: No such file or directory</code></pre>
+		<h1>404 &ndash; page not found</h1>
+		<p><a href="/">cd ~</a> &middot; <a href="/blog/">ls blog/</a></p>
+	</main>
+	<script is:inline>
+		document.querySelectorAll(".path").forEach((el) => (el.textContent = location.pathname));
+	</script>
+</body>
+</html>
+
+<style>
+	.prompt .path {
+		color: inherit;
+		font-weight: inherit;
+	}
+	.notfound pre {
+		margin: 1rem 0 2rem;
+		white-space: pre-wrap;
+		opacity: 0.8;
+	}
+</style>
