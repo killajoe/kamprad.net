@@ -1,6 +1,7 @@
 ---
 // src/pages/404.astro
 import "../styles/global.css";
+import ThemeToggle from '../components/ThemeToggle.astro';
 
 const title = "404 – Not Found – joekamprad";
 ---
@@ -15,6 +16,7 @@ const title = "404 – Not Found – joekamprad";
 	<link rel="icon" href="/favicon.ico" sizes="any" />
 </head>
 <body>
+	<ThemeToggle />
 	<main class="notfound">
 		<p class="prompt"><span>joe@kamprad</span>:~$ cd <span class="path">somewhere</span></p>
 		<pre><code>bash: cd: <span class="path">somewhere</span>: No such file or directory</code></pre>

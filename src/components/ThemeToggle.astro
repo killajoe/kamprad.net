@@ -1,0 +1,85 @@
+---
+// Light/dark switch. Place it directly after <body> on every page.
+// Default is the system setting; a click stores the choice in localStorage.
+---
+
+<button id="theme-toggle" type="button" hidden>
+	<svg class="sun" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+		<circle cx="12" cy="12" r="4.5"></circle>
+		<path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"></path>
+	</svg>
+	<svg class="moon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+		<path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"></path>
+	</svg>
+</button>
+
+<script is:inline>
+	// Runs before the page content is painted, so there is no color flash.
+	(() => {
+		const root = document.documentElement;
+		const button = document.getElementById('theme-toggle');
+		const systemLight = matchMedia('(prefers-color-scheme: light)');
+		const current = () => root.dataset.theme || (systemLight.matches ? 'light' : 'dark');
+		const other = () => (current() === 'light' ? 'dark' : 'light');
+		const updateLabel = () => {
+			button.dataset.next = other();
+			button.title = `Switch to ${other()} theme`;
+			button.setAttribute('aria-label', button.title);
+		};
+
+		try {
+			const saved = localStorage.getItem('theme');
+			if (saved === 'light' || saved === 'dark') root.dataset.theme = saved;
+		} catch {}
+
+		button.addEventListener('click', () => {
+			root.dataset.theme = other();
+			try {
+				localStorage.setItem('theme', root.dataset.theme);
+			} catch {}
+			updateLabel();
+		});
+		systemLight.addEventListener('change', updateLabel);
+		updateLabel();
+		button.hidden = false;
+	})();
+</script>
+
+<style is:global>
+	:root {
+		color-scheme: light dark;
+	}
+	:root[data-theme='light'] {
+		color-scheme: light;
+	}
+	:root[data-theme='dark'] {
+		color-scheme: dark;
+	}
+	#theme-toggle {
+		position: absolute;
+		top: 0.1rem;
+		right: 1rem;
+		padding: 0.3rem;
+		background: none;
+		border: 0;
+		color: var(--dim);
+		cursor: pointer;
+	}
+	#theme-toggle svg {
+		display: block;
+		fill: none;
+		stroke: currentColor;
+		stroke-width: 2;
+		stroke-linecap: round;
+		stroke-linejoin: round;
+	}
+	/* Show the icon of the theme a click switches to */
+	#theme-toggle[data-next='light'] .moon,
+	#theme-toggle[data-next='dark'] .sun {
+		display: none;
+	}
+	#theme-toggle:hover,
+	#theme-toggle:focus-visible {
+		color: var(--accent);
+	}
+</style>

@@ -1,5 +1,6 @@
 ---
 import { getCollection } from 'astro:content';
+import ThemeToggle from '../components/ThemeToggle.astro';
 
 const latestPosts = (await getCollection('blog'))
 	.sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf())
@@ -16,6 +17,7 @@ const latestPosts = (await getCollection('blog'))
 	<link rel="icon" href="/favicon.ico" sizes="any" />
 </head>
 <body>
+	<ThemeToggle />
 	<main>
 		<img class="avatar" src="/images/joelila-circle_500.png" alt="joekamprad" width="140" height="140" />
 		<div class="prompt"><span>joe@kamprad.net</span>:~$ cat welcome.txt</div>
@@ -57,20 +59,11 @@ const latestPosts = (await getCollection('blog'))
 
 	<style>
 		:root {
-			--bg: #0b0d12;
-			--fg: #d7dae0;
-			--accent: #7f7fff;
-			--dim: #5b6070;
-			--glow: rgba(127, 127, 255, 0.12);
-		}
-		@media (prefers-color-scheme: light) {
-			:root {
-				--bg: #f4f5f8;
-				--fg: #1c1e26;
-				--accent: #5a4fcf;
-				--dim: #8a8fa0;
-				--glow: rgba(90, 79, 207, 0.08);
-			}
+			--bg: light-dark(#f4f5f8, #0b0d12);
+			--fg: light-dark(#1c1e26, #d7dae0);
+			--accent: light-dark(#5a4fcf, #7f7fff);
+			--dim: light-dark(#8a8fa0, #5b6070);
+			--glow: light-dark(rgba(90, 79, 207, 0.08), rgba(127, 127, 255, 0.12));
 		}
 		* {
 			box-sizing: border-box;

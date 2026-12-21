@@ -1,6 +1,7 @@
 ---
 // src/pages/privacy.astro
 import "../styles/global.css";
+import ThemeToggle from '../components/ThemeToggle.astro';
 
 const title = "Data protection and rights – joekamprad";
 const description = "Licence and data protection information for kamprad.net.";
@@ -16,6 +17,7 @@ const date = new Date("2019-06-04");
 	<meta name="description" content={description} />
 </head>
 <body>
+	<ThemeToggle />
 	<main>
 		<p class="prompt"><span>joe@kamprad</span>:~$ cat privacy.md</p>
 

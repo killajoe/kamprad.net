@@ -2,6 +2,7 @@
 import { getCollection } from 'astro:content';
 import '../../styles/global.css';
 import { slugify } from '../../utils/categories';
+import ThemeToggle from '../../components/ThemeToggle.astro';
 
 export async function getStaticPaths() {
 	const posts = (await getCollection('blog')).sort(
@@ -35,6 +36,7 @@ const { name, posts } = Astro.props;
 	<link rel="icon" href="/favicon.ico" sizes="any" />
 </head>
 <body>
+	<ThemeToggle />
 	<main>
 		<nav class="top-nav" aria-label="Navigation">
 			<a href="/">cd ~</a>

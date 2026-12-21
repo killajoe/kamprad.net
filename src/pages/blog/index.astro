@@ -3,6 +3,7 @@ import { getCollection, render } from 'astro:content';
 import '../../styles/global.css';
 import { Image } from 'astro:assets';
 import { slugify } from '../../utils/categories';
+import ThemeToggle from '../../components/ThemeToggle.astro';
 
 const posts = (await getCollection('blog')).sort(
 	(a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()
@@ -31,6 +32,7 @@ const categories = [...counts].sort((a, b) => a[1].name.localeCompare(b[1].name)
 	<link rel="icon" href="/favicon.ico" sizes="any" />
 </head>
 <body>
+	<ThemeToggle />
 	<main>
 		<nav class="top-nav">
 			<a href="/">&larr; cd ~</a>

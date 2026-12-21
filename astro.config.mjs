@@ -11,6 +11,10 @@ export default defineConfig({
 	integrations: [mdx(), sitemap()],
 	markdown: {
 		remarkPlugins: [remarkYouTube],
+		shikiConfig: {
+			themes: { light: 'github-light', dark: 'github-dark' },
+			defaultColor: 'light-dark()',
+		},
 	},
 	fonts: [
 		{

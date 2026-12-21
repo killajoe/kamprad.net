@@ -1,6 +1,7 @@
 ---
 // src/pages/about.astro
 import "../styles/global.css";
+import ThemeToggle from '../components/ThemeToggle.astro';
 
 const title = "About me – joekamprad";
 const description =
@@ -28,6 +29,7 @@ const links = [
 	<meta property="og:image" content={image} />
 </head>
 <body>
+	<ThemeToggle />
 	<main class="about">
 		<p class="prompt"><span>joe@kamprad</span>:~$ cat about.md</p>
 
