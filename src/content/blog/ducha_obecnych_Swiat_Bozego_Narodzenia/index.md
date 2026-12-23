@@ -1,17 +1,9 @@
 ---
-title: "#ducha_obecnych_Swiat_Bozego_Narodzenia"
+title: "#ducha obecnych Swiat Bozego Narodzenia"
 date: 2026-12-23
 categories:
   - "society"
 heroImage: "./images/milosc_blizniego.jpeg"
----
-
----
-title: "Der Geist der gegenwärtigen Weihnacht"
-date: 2026-12-23
-categories:
-  - "society"
-heroImage: "./images/milosc_blizniego.png"
 ---
 
 Gestern waren wir beim Fleischer, das Fleisch für die Festtage besorgen. Die Qualität dort ist immer sehr gut, und das hat sich herumgesprochen: Die Schlange ist lang, und wir warten eine ganze Weile.
