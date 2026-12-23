@@ -1,5 +1,5 @@
 ---
-title: "#ducha obecnych Swiat Bozego Narodzenia"
+title: "# Duch tegorocznych świąt Bożego Narodzenia"
 date: 2026-12-23
 categories:
   - "society"
