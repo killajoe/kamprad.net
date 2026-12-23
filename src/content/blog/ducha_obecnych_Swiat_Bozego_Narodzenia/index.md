@@ -6,7 +6,7 @@ categories:
 heroImage: "./images/milosc_blizniego.jpeg"
 ---
 
-Gestern waren wir beim Fleischer, das Fleisch für die Festtage besorgen. Die Qualität dort ist immer sehr gut, und das hat sich herumgesprochen: Die Schlange ist lang, und wir warten eine ganze Weile.
+Gestern waren wir beim Metzger, das Fleisch für die Festtage besorgen. Die Qualität dort ist immer sehr gut, und das hat sich herumgesprochen: Die Schlange ist lang, und wir warten eine ganze Weile.
 
 Hinter der Theke haben vier oder fünf Frauen alle Hände voll zu tun. Davor kaufen alle reichlich ein. Weihnachten wird hier in Kilo gemessen.
 
