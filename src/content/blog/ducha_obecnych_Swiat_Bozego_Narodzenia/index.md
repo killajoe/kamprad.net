@@ -6,36 +6,44 @@ categories:
 heroImage: "./images/milosc_blizniego.jpeg"
 ---
 
-Es war kurz vor dem Fest, und wir wollten bei einem Fleischer, der für seine sehr gute Qualität bekannt ist, unser Fleisch für die Feiertage besorgen.
+---
+title: "Der Geist der gegenwärtigen Weihnacht"
+date: 2026-12-23
+categories:
+  - "society"
+heroImage: "./images/milosc_blizniego.png"
+---
 
-Die Schlange war lang. Hinter der Theke hatten vier oder fünf Frauen alle Hände voll zu tun, denn an diesem Tag kauften alle reichlich ein.
+Es war kurz vor dem Fest, in jenen Tagen, in denen alle Welt noch schnell etwas besorgen muss und die Stille Nacht noch weit entfernt scheint. Auch wir hatten uns aufgemacht, zu einem Fleischer, dessen gute Ware uns noch nie enttäuscht hat.
 
-## Kann ich auch nur Zwei Weißwürste aus der Packung bitte?
+Lang war die Schlange, und langsam rückte sie voran. Hinter der Theke eilten vier oder fünf Frauen hin und her, wogen und schnitten, packten und reichten, denn reichlich sollte es sein auf den Tischen der Stadt.
 
-Endlich waren wir an der Reihe. Unsere Bedienerin, eine Ukrainerin, war freundlich und flink, und alles lief wie am Schnürchen. Bis meine Frau fragte, ob sie aus einer Packung mit acht Weißwürsten auch nur zwei Stück haben könne.
+## Zwei von acht
 
-Die Bedienerin wandte sich fragend an ihre Kolleginnen, doch keine reagierte. Also fasste sie sich ein Herz und stach ein Loch in die Packung, um uns fertig bedienen zu können.
+Die Frau, die uns bediente, kam aus der Ukraine. Freundlich war sie und flink, und jeder Handgriff saß. Dann stellte meine Frau eine kleine Frage: ob sie aus dem Päckchen mit den acht Weißwürsten wohl auch nur zwei haben könne.
 
-Da fauchte eine andere, Mitarbeiterin sie an:
+Fragend blickte die Bedienerin zu ihren Kolleginnen. Sie fragte die eine, sie fragte die andere, doch ihre Worte verhallten im Trubel. So entschied sie selbst und stach ein Loch in die Packung, nur ein kleines, für zwei Würste und einen zufriedenen Menschen.
+
+Da fuhr ein Fauchen durch die warme Luft. Es kam von einer polnischen Kollegin:
 
 > „Nein, die werden nur in ganzen Packungen verkauft! Es ist erst Montag, die werden dann doch schlecht!“
 
-Und als wäre das nicht genug, stimmten andere auch noch mit ein und gaben der Faucherin recht.
+Und wie ein Echo fielen andere mit ein, und mit jeder Stimme wurde es kälter hinter der Theke.
 
-## Ein Wort zur rechten Zeit
+## Ein Wort wie eine Kerze
 
-Meine Frau konnte nicht anders, als unsere Bedienerin zu verteidigen. Und sie blieb nicht allein: Ein älteres Ehepaar neben uns, das gerade von der Faucherin bedient wurde, pflichtete ihr bei.
+Meine Frau konnte nicht schweigen. Sie stellte sich vor die, die eben noch so freundlich zu uns gewesen war, mit nichts als ein paar Worten. Und wie eine Kerze sich an der anderen entzündet, so fand ihr Wort ein zweites: Neben uns stand ein älteres Ehepaar, das gerade von der Faucherin bedient wurde, und beide gaben meiner Frau recht.
 
-Etwas betroffen war meine Frau trotzdem. Fast entschuldigend erklärte sie, dass die Weißwürste hier immer so gut schmecken und nicht mit zu viel Majoran überwürzt sind. Nur sei sie bei uns eben die Einzige, die sie isst.
+Ein wenig betroffen war sie dennoch. Leise, fast als müsse sie sich entschuldigen, erzählte sie, wie gut die Weißwürste hier immer schmecken, so fein gewürzt und nicht im Majoran ertränkt. Nur sei sie bei uns eben die Einzige, die sie isst.
 
-Da sagte der ältere Herr, er nehme den Rest der Packung.
+Der alte Herr hörte es. Und er nahm den Rest der Packung.
 
 ## Das Leuchten
 
-Die Faucherin bediente das Paar still zu Ende und versuchte, den Blicken auszuweichen.
+Da wurde es still. Stumm bediente die Faucherin das Paar zu Ende, und ihr Blick suchte einen Ort, an dem ihm niemand begegnete.
 
-Unsere Bedienerin aber bekam ein Leuchten in den Augen, wie ein kleines Mädchen, das als Prinzessin verkleidet ist und gerade ein Pony geschenkt bekommen hat.
+In den Augen unserer Bedienerin aber ging ein Leuchten auf, hell wie bei einem kleinen Mädchen, das als Prinzessin verkleidet ist und gerade ein Pony geschenkt bekommen hat.
 
-Manchmal braucht es für ein kleines Wunder der Nächstenliebe eben nur sechs Weißwürste und einen Zweiten, der sie nimmt.
+Draußen hingen die Lichter der Stadt. Das schönste aber brannte an diesem Tag hinter einer Fleischertheke.
 
 **Frohe Weihnachten!**
