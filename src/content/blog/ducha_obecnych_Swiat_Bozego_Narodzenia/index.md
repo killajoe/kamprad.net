@@ -18,7 +18,7 @@ Unsere Bedienerin versucht, ihre Kolleginnen zu fragen. Keine reagiert. Ihre Fra
 
 Also entscheidet sie selbst und sticht ein Loch in die Packung, um uns fertig zu bedienen.
 
-Eine andere Mitarbeiterin, eine Polin, faucht sie an:
+Eine andere Mitarbeiterin, faucht sie an:
 
 > „Nein, die werden nur in ganzen Packungen verkauft! Es ist erst Montag, die werden dann schlecht …“
 
