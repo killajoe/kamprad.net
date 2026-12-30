@@ -14,7 +14,7 @@ categories:
 # 1997 Club Culture/typewriterart
 ![](images/clubculture-1-743x1024.png)
 
-# 1997: *UCB – Urban Commotion Brainchild. An old typewriter piece, left exactly as it was (mind the context)
+# 1997: UCB – Urban Commotion Brainchild. Straight from the dot matrix printer, written on DOS, left exactly as it was: loud, angry and young.
 ![](images/ucb-743x1024.png)
 
 # 1998: RE(Evolution)
