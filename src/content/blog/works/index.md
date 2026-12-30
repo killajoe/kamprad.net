@@ -8,22 +8,20 @@ categories:
 ## #art#work#typographics
 
 ![](images/meltiungfirepot.jpg)
+
 ![](images/havelgutburger-1024x1013.png)
 
+# 1997 Club Culture/typewriterart
 ![](images/clubculture-1-743x1024.png)
 
-
-
+# 1997: *UCB – Urban Commotion Brainchild. An old typewriter piece, left exactly as it was (mind the context)
 ![](images/ucb-743x1024.png)
 
-
+# 1998: RE(Evolution)
 ![](images/kulturrevolution-731x1024.png)
 
-
-
+# 1998 Handwriting
 ![](images/der-dachs-743x1024.png)
-
-
 
 ## **code#works:**
 
